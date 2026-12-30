@@ -5,7 +5,7 @@ Do these in order, one commit each. Before each commit, `bun run typecheck`, `bu
 | # | Task | Criteria | Done |
 | --- | --- | --- | --- |
 | 1 | **Scaffold and Vitest.** See the notes below. Includes one passing test. | Setup for all | ✅ |
-| 2 | **Allowlist.** Pure parsing and matching functions. | AUTH-1 | |
+| 2 | **Allowlist.** Pure parsing and matching functions. | AUTH-1 | ✅ |
 | 3 | **Auth config and database.** Better Auth factory with sign-up disabled, admin plugin and login hook. Drizzle schema and first migration, including the rate limit table. | AUTH-2, AUTH-5 | |
 | 4 | **Auth route handler.** Allow only sign-in and sign-out. Set up rate limiting and the client IP header. | AUTH-2, AUTH-3, AUTH-14 | |
 | 5 | **Access helper.** `evaluateAccess` and `requireAccess`. | AUTH-6, AUTH-8 | |

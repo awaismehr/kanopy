@@ -9,7 +9,7 @@ const { getAuth } = vi.hoisted(() => ({ getAuth: vi.fn() }));
 vi.mock("@/lib/auth", () => ({ getAuth }));
 
 import { authRequest, createTestAuth, PASSWORD } from "@/test/auth";
-import { POST } from "./route";
+import { POST } from "@/app/api/auth/[...all]/route";
 
 test("AUTH-14 a fourth sign-in within 10 seconds is refused, per client IP", async () => {
   vi.stubEnv("ALLOWED_EMAILS", "listed@example.com");

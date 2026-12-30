@@ -4,8 +4,8 @@ import {
   type ProjectQuery,
   queryProjects,
   toSearchParams,
-} from "./project-query";
-import type { Project } from "./project-schema";
+} from "@/lib/project-query";
+import type { Project } from "@/lib/project-schema";
 
 function project(id: string, fields: Partial<Project> = {}): Project {
   return {

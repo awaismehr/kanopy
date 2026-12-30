@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, test, vi } from "vitest";
 import { createTestAuth, PASSWORD } from "@/test/auth";
-import { resetAccount, seedAccounts, validateSettings } from "./seed";
+import { resetAccount, seedAccounts, validateSettings } from "@/lib/seed";
 
 describe("AUTH-9 validateSettings", () => {
   test("returns the allowed emails and the password", () => {

@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { safeNextPath, signInErrorMessage } from "./login";
+import { safeNextPath, signInErrorMessage } from "@/lib/login";
 
 describe("AUTH-4 safeNextPath", () => {
   test.each([

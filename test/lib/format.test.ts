@@ -1,5 +1,5 @@
 import { afterEach, expect, test, vi } from "vitest";
-import { formatBudget, formatLabel } from "./format";
+import { formatBudget, formatLabel } from "@/lib/format";
 
 afterEach(() => {
   vi.unstubAllEnvs();
@@ -15,7 +15,7 @@ test.each(["Pacific/Honolulu", "UTC", "Pacific/Auckland"])(
     // The formatter is created on import, so load it after setting the zone.
     vi.stubEnv("TZ", timeZone);
     vi.resetModules();
-    const { formatDate } = await import("./format");
+    const { formatDate } = await import("@/lib/format");
     expect(formatDate("2026-01-01")).toBe("Jan 1, 2026");
   },
 );

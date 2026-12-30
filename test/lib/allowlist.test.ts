@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { isAllowedEmail, parseAllowedEmails } from "./allowlist";
+import { isAllowedEmail, parseAllowedEmails } from "@/lib/allowlist";
 
 describe("AUTH-1 parseAllowedEmails", () => {
   test("splits on commas, trims and lowercases", () => {

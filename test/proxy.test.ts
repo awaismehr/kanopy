@@ -1,7 +1,7 @@
 import { unstable_doesMiddlewareMatch } from "next/experimental/testing/server";
 import { NextRequest, NextResponse } from "next/server";
 import { describe, expect, test } from "vitest";
-import { config, proxy } from "./proxy";
+import { config, proxy } from "@/proxy";
 
 /** Runs the proxy as Next.js does: only on paths that its matcher covers. */
 function visit(path: string, cookie?: string) {

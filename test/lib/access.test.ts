@@ -3,7 +3,7 @@ import { DrizzleQueryError } from "drizzle-orm";
 import { NextRequest } from "next/server";
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 import { authRequest, createTestAuth, PASSWORD } from "@/test/auth";
-import { evaluateAccess, requireAccess } from "./access";
+import { evaluateAccess, requireAccess } from "@/lib/access";
 
 const { getAuth, headers, cookies } = vi.hoisted(() => ({
   getAuth: vi.fn(),

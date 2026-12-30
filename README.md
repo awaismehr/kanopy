@@ -112,7 +112,7 @@ drizzle/      Database migrations
 lib/          Auth, access checks, search and data access
 scripts/      Account seed script
 specs/        Specifications and acceptance criteria
-test/         Shared test setup
+test/         Tests and shared test setup
 proxy.ts      Early redirect to the login page
 ```
 

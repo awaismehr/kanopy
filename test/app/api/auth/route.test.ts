@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 import { authRequest, createTestAuth, PASSWORD } from "@/test/auth";
-import * as route from "./route";
+import * as route from "@/app/api/auth/[...all]/route";
 
 const { getAuth } = vi.hoisted(() => ({ getAuth: vi.fn() }));
 vi.mock("@/lib/auth", () => ({ getAuth }));

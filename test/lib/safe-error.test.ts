@@ -1,7 +1,7 @@
 import { DrizzleQueryError } from "drizzle-orm";
 import { afterEach, expect, test, vi } from "vitest";
 import { authRequest, createTestAuth, PASSWORD } from "@/test/auth";
-import { describeError } from "./safe-error";
+import { describeError } from "@/lib/safe-error";
 
 afterEach(() => {
   vi.unstubAllEnvs();

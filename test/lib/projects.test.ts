@@ -1,10 +1,10 @@
 import { beforeEach, describe, expect, test, vi } from "vitest";
 import data from "@/data/projects.json";
-import { parseQuery } from "./project-query";
-import { getProject, listProjects } from "./projects";
+import { parseQuery } from "@/lib/project-query";
+import { getProject, listProjects } from "@/lib/projects";
 
 const { requireAccess } = vi.hoisted(() => ({ requireAccess: vi.fn() }));
-vi.mock("./access", () => ({ requireAccess }));
+vi.mock("@/lib/access", () => ({ requireAccess }));
 
 beforeEach(() => {
   requireAccess.mockReset().mockResolvedValue({ email: "listed@example.com" });

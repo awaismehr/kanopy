@@ -3,7 +3,7 @@
 ## Vitest setup
 - Run with `bun run test` (`vitest run`). Do not use `bun test`, which starts Bun's own runner.
 - Tests run in the Node environment. There are no component tests, so jsdom is not needed.
-- Tests sit next to the code as `*.test.ts`. `vite-tsconfig-paths` resolves the `@/` alias.
+- Tests are in `test/` as `*.test.ts`, in folders that match the code: `lib/allowlist.ts` is tested by `test/lib/allowlist.test.ts`. Shared setup is also in `test/`. `vite-tsconfig-paths` resolves the `@/` alias.
 - `server-only` is aliased to an empty module, because it throws outside Next.js.
 - Never weaken or delete a test to make it pass.
 

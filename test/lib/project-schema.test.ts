@@ -1,6 +1,6 @@
 import { describe, expect, test } from "vitest";
 import data from "@/data/projects.json";
-import { parseProjects, STATUSES, TYPES } from "./project-schema";
+import { parseProjects, STATUSES, TYPES } from "@/lib/project-schema";
 
 const valid = {
   id: "harbor-bridge",

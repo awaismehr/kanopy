@@ -22,9 +22,9 @@ Installed versions as of 2026-12-30. Parts marked – are added by later tasks.
 | Language | TypeScript, strict | 5.9.3 | 7.1.2 (use 5.x, see Assumptions) |
 | Styling | Tailwind CSS | 4.3.3 | 4.3.5 |
 | Components | shadcn/ui (`shadcn` CLI) | 4.24.1 | 4.24.1 |
-| Auth | Better Auth, email and password | – | 1.7.32 |
-| Database (auth only) | Neon Postgres, `@neondatabase/serverless` | – | 1.2.2 |
-| ORM | Drizzle (`drizzle-orm` / `drizzle-kit`) | – | 0.45.4 / 0.31.11 |
+| Auth | Better Auth, email and password | 1.7.32 | 1.7.32 |
+| Database (auth only) | Neon Postgres, `@neondatabase/serverless` | 1.2.2 | 1.2.2 |
+| ORM | Drizzle (`drizzle-orm` / `drizzle-kit`) | 0.45.4 / 0.31.11 | 0.45.4 / 0.31.11 |
 | Project data | JSON in the repo | – | – |
 | Data validation | Zod | – | – |
 | Tests | Vitest | 5.1.2 | 5.1.2 |

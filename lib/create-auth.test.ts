@@ -80,6 +80,13 @@ describe("AUTH-5 sign-in", () => {
     expect(unlisted).toEqual(refused);
   });
 
+  test("spaces around the email do not reveal who is listed", async () => {
+    const listed = { email: " listed@example.com ", password: PASSWORD };
+    const unlisted = { email: " nobody@example.com ", password: PASSWORD };
+    expect(await signIn(listed)).toEqual(refused);
+    expect(await signIn(unlisted)).toEqual(refused);
+  });
+
   test("an empty allowlist refuses everyone", async () => {
     vi.stubEnv("ALLOWED_EMAILS", "");
     expect(

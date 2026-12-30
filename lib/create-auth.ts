@@ -11,6 +11,7 @@ function isSignInAllowed(body: Record<string, unknown> | undefined): boolean {
   const { email, password, ...otherFields } = body ?? {};
   return (
     typeof email === "string" &&
+    email === email.trim() &&
     typeof password === "string" &&
     password.length <= MAX_PASSWORD_LENGTH &&
     Object.keys(otherFields).length === 0 &&

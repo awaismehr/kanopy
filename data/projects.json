@@ -1,0 +1,572 @@
+[
+  {
+    "id": "marlow-bay-harbor-bridge",
+    "title": "Harbor Bridge Renewal",
+    "type": "government",
+    "organization": "City of Marlow Bay",
+    "category": "Infrastructure",
+    "status": "active",
+    "budget": 48200000,
+    "startDate": "2025-03-10",
+    "endDate": "2027-11-30",
+    "location": "Marlow Bay, Calder",
+    "summary": "Replaces the deck and bearings of a 1961 bridge while keeping two lanes open.",
+    "description": "The bridge carries 31,000 vehicles a day and is the only crossing for the eastern docks. Inspections in 2023 found corrosion in 40 percent of the deck supports.\n\nWork is split into four stages so that two lanes stay open. The first stage, covering the north approach, is finished.",
+    "tags": [
+      "bridge",
+      "construction",
+      "roads"
+    ]
+  },
+  {
+    "id": "northvale-clinic-network",
+    "title": "Rural Clinic Network",
+    "type": "government",
+    "organization": "Northvale County Health Office",
+    "category": "Health",
+    "status": "active",
+    "budget": 12750000,
+    "startDate": "2025-09-01",
+    "endDate": "2027-08-31",
+    "location": "Northvale County, Calder",
+    "summary": "Opens six walk-in clinics in towns more than 40 minutes from a hospital.",
+    "description": "Six small clinics will offer primary care, vaccinations and basic tests. Each one reuses an existing public building to keep costs down.\n\nTwo clinics are open. The next two are being fitted out, and staff recruitment is the main schedule risk.",
+    "tags": [
+      "clinics",
+      "rural",
+      "primary care"
+    ]
+  },
+  {
+    "id": "tessaly-school-retrofit",
+    "title": "School Energy Retrofit",
+    "type": "government",
+    "organization": "Tessaly Unified School District",
+    "category": "Education",
+    "status": "active",
+    "budget": 21400000,
+    "startDate": "2026-02-16",
+    "endDate": "2028-06-30",
+    "location": "Tessaly, Ardenne",
+    "summary": "Upgrades heating, windows and lighting in 18 schools to cut energy bills by a third.",
+    "description": "Eighteen schools built before 1980 will get heat pumps, new windows and LED lighting. Noisy work happens during school holidays.\n\nSavings will be measured for two years after each school is finished and published every term.",
+    "tags": [
+      "schools",
+      "energy",
+      "retrofit"
+    ]
+  },
+  {
+    "id": "calder-coastal-rail",
+    "title": "Coastal Rail Signalling",
+    "type": "government",
+    "organization": "Calder State Rail Authority",
+    "category": "Transport",
+    "status": "active",
+    "budget": 96500000,
+    "startDate": "2024-06-03",
+    "endDate": "2028-12-15",
+    "location": "Calder coast",
+    "summary": "Replaces 1970s signals on 140 miles of track so trains can run every ten minutes.",
+    "description": "The current signals limit the line to four trains an hour. The new system allows six and reports faults before they cause delays.\n\nThe southern section went live in 2026. Weekend closures for the northern section are published three months ahead.",
+    "tags": [
+      "rail",
+      "signalling",
+      "public transport"
+    ]
+  },
+  {
+    "id": "wrenfield-wetland",
+    "title": "Wrenfield Wetland Restoration",
+    "type": "government",
+    "organization": "Wrenfield Water District",
+    "category": "Environment",
+    "status": "active",
+    "budget": 6900000,
+    "startDate": "2025-05-05",
+    "endDate": "2027-10-29",
+    "location": "Wrenfield, Ardenne",
+    "summary": "Restores 320 acres of wetland to store flood water and bring back native birds.",
+    "description": "Old drainage channels will be blocked so that the land can flood naturally. The site should hold enough water to protect 900 homes downstream.\n\nVolunteers and local schools are helping to plant native reeds.",
+    "tags": [
+      "wetland",
+      "flooding",
+      "conservation"
+    ]
+  },
+  {
+    "id": "dunmere-dispatch",
+    "title": "Emergency Dispatch Upgrade",
+    "type": "government",
+    "organization": "Dunmere Public Safety Department",
+    "category": "Public Safety",
+    "status": "active",
+    "budget": 9300000,
+    "startDate": "2026-01-12",
+    "endDate": "2027-05-28",
+    "location": "Dunmere, Calder",
+    "summary": "Moves fire, police and ambulance dispatch onto one shared system.",
+    "description": "Three services use separate systems and pass calls to each other by phone. A shared system will show every available crew on one map.\n\nThe old systems will run alongside the new one for 60 days before they are switched off.",
+    "tags": [
+      "emergency",
+      "dispatch",
+      "911"
+    ]
+  },
+  {
+    "id": "ardenne-open-budget",
+    "title": "Open Budget Portal",
+    "type": "government",
+    "organization": "Ardenne State Treasury",
+    "category": "Finance",
+    "status": "completed",
+    "budget": 1850000,
+    "startDate": "2024-01-08",
+    "endDate": "2025-06-27",
+    "location": "Port Ardenne, Ardenne",
+    "summary": "Publishes every state payment over $1,000 in a public, searchable site.",
+    "description": "Residents can look up payments by department, supplier or year. Data is updated each night from the state accounts.\n\nThe portal opened in June 2025 and replaced a yearly PDF report.",
+    "tags": [
+      "open data",
+      "budget",
+      "transparency"
+    ]
+  },
+  {
+    "id": "kestrel-valley-water",
+    "title": "Kestrel Valley Water Mains",
+    "type": "government",
+    "organization": "Kestrel Valley Utilities Board",
+    "category": "Infrastructure",
+    "status": "completed",
+    "budget": 33600000,
+    "startDate": "2022-04-04",
+    "endDate": "2025-09-19",
+    "location": "Kestrel Valley, Calder",
+    "summary": "Replaced 52 miles of leaking pipe and cut water loss from 24 to 9 percent.",
+    "description": "The oldest pipes dated from 1928 and leaked almost a quarter of the supply. Crews replaced them street by street over three summers.\n\nSensors on the new mains now report leaks within an hour.",
+    "tags": [
+      "water",
+      "pipes",
+      "utilities"
+    ]
+  },
+  {
+    "id": "larkhaven-library-access",
+    "title": "Library Digital Access",
+    "type": "government",
+    "organization": "Larkhaven Public Libraries",
+    "category": "Education",
+    "status": "completed",
+    "budget": 740000,
+    "startDate": "2024-08-19",
+    "endDate": "2025-12-12",
+    "location": "Larkhaven, Ardenne",
+    "summary": "Lends laptops and mobile hotspots through all 11 library branches.",
+    "description": "Residents can borrow a laptop or a hotspot for three weeks with a library card. Staff also run weekly classes on basic computer skills.\n\nEquipment was borrowed 8,400 times in the first year.",
+    "tags": [
+      "libraries",
+      "digital inclusion",
+      "laptops"
+    ]
+  },
+  {
+    "id": "brackwater-ferry",
+    "title": "Electric Ferry Pilot",
+    "type": "government",
+    "organization": "Brackwater Port Authority",
+    "category": "Transport",
+    "status": "on-hold",
+    "budget": 17800000,
+    "startDate": "2025-10-06",
+    "endDate": "2028-03-31",
+    "location": "Brackwater, Calder",
+    "summary": "Tests one battery-powered ferry on the busiest harbor route.",
+    "description": "The pilot would replace one of four diesel ferries and measure cost, noise and reliability for a year.\n\nWork is paused while the grid connection at the main dock is redesigned.",
+    "tags": [
+      "ferry",
+      "electric",
+      "harbor"
+    ]
+  },
+  {
+    "id": "stonemarsh-landfill-gas",
+    "title": "Landfill Gas Capture",
+    "type": "government",
+    "organization": "Stonemarsh Waste Authority",
+    "category": "Environment",
+    "status": "planned",
+    "budget": 11200000,
+    "startDate": "2027-04-05",
+    "endDate": "2029-02-23",
+    "location": "Stonemarsh, Ardenne",
+    "summary": "Captures methane from a closed landfill to power 2,600 homes.",
+    "description": "Wells across the closed site will collect gas that is currently burned off. A small power station will sell electricity to the local grid.\n\nThe design is approved and the construction contract is being prepared.",
+    "tags": [
+      "methane",
+      "energy",
+      "waste"
+    ]
+  },
+  {
+    "id": "fallowmere-wildfire-alerts",
+    "title": "Wildfire Early Warning",
+    "type": "government",
+    "organization": "Fallowmere Emergency Services",
+    "category": "Public Safety",
+    "status": "planned",
+    "budget": 5400000,
+    "startDate": "2027-02-01",
+    "endDate": "2028-05-31",
+    "location": "Fallowmere, Ardenne",
+    "summary": "Places 85 smoke sensors and cameras across high-risk forest.",
+    "description": "Sensors will report smoke to the control room within two minutes. Residents will get alerts by text message in four languages.\n\nSites were chosen using 20 years of fire records.",
+    "tags": [
+      "wildfire",
+      "sensors",
+      "alerts"
+    ]
+  },
+  {
+    "id": "osterby-bus-lanes",
+    "title": "Osterby Rapid Bus Lanes",
+    "type": "government",
+    "organization": "Osterby Transit Agency",
+    "category": "Transport",
+    "status": "planned",
+    "budget": 27300000,
+    "startDate": "2027-06-14",
+    "endDate": "2029-09-28",
+    "location": "Osterby, Calder",
+    "summary": "Adds nine miles of bus-only lanes between downtown and the university.",
+    "description": "Buses on this route are late 38 percent of the time. Separate lanes and priority at traffic lights should cut the journey from 41 to 26 minutes.\n\nPublic consultation closed with 3,100 responses.",
+    "tags": [
+      "buses",
+      "roads",
+      "public transport"
+    ]
+  },
+  {
+    "id": "greywick-courthouse",
+    "title": "Courthouse Expansion",
+    "type": "government",
+    "organization": "Greywick County Courts",
+    "category": "Infrastructure",
+    "status": "cancelled",
+    "budget": 39000000,
+    "startDate": "2025-01-20",
+    "endDate": "2027-12-17",
+    "location": "Greywick, Calder",
+    "summary": "Would have added four courtrooms and a public service hall.",
+    "description": "The expansion was planned when case numbers were rising. Remote hearings have since reduced demand for courtrooms.\n\nThe county cancelled the project in 2026 and is repairing the current building instead.",
+    "tags": [
+      "courts",
+      "construction",
+      "public buildings"
+    ]
+  },
+  {
+    "id": "penrow-records-digitization",
+    "title": "Land Records Digitization",
+    "type": "government",
+    "organization": "Penrow County Recorder",
+    "category": "Data",
+    "status": "completed",
+    "budget": 2300000,
+    "startDate": "2023-02-13",
+    "endDate": "2025-03-28",
+    "location": "Penrow, Ardenne",
+    "summary": "Scanned 1.9 million deeds and maps and made them searchable online.",
+    "description": "Paper records going back to 1884 were scanned, indexed and checked by hand. Title searches that took days now take minutes.\n\nThe originals are stored in a climate-controlled archive.",
+    "tags": [
+      "records",
+      "digitization",
+      "archives"
+    ]
+  },
+  {
+    "id": "hollin-ridge-cyber-defense",
+    "title": "Municipal Cyber Defense",
+    "type": "government",
+    "organization": "Hollin Ridge Technology Office",
+    "category": "Security",
+    "status": "active",
+    "budget": 3900000,
+    "startDate": "2026-04-06",
+    "endDate": "2027-09-30",
+    "location": "Hollin Ridge, Calder",
+    "summary": "Brings 14 city departments under one security monitoring team.",
+    "description": "Each department has run its own security tools until now. A shared team will watch all systems around the clock and run yearly drills.\n\nNine of the 14 departments have moved over.",
+    "tags": [
+      "cybersecurity",
+      "monitoring",
+      "local government"
+    ]
+  },
+  {
+    "id": "quillmere-api-gateway",
+    "title": "Relay API Gateway",
+    "type": "software",
+    "organization": "Quillmere Software",
+    "category": "Developer Tools",
+    "status": "active",
+    "budget": 1400000,
+    "startDate": "2026-03-02",
+    "endDate": "2027-04-30",
+    "location": "Remote",
+    "summary": "A gateway that adds rate limits, keys and usage reports to any web API.",
+    "description": "Teams put Relay in front of an existing API without changing its code. It checks keys, limits traffic and shows who is using what.\n\nA beta with 12 companies is running. The first stable release will focus on easier setup.",
+    "tags": [
+      "api",
+      "gateway",
+      "rate limiting"
+    ]
+  },
+  {
+    "id": "osterfen-triage",
+    "title": "Clinic Triage Assistant",
+    "type": "software",
+    "organization": "Osterfen Labs",
+    "category": "Health",
+    "status": "active",
+    "budget": 2650000,
+    "startDate": "2025-11-03",
+    "endDate": "2027-03-26",
+    "location": "Port Ardenne, Ardenne",
+    "summary": "Helps nurses sort patient messages by urgency before a doctor reads them.",
+    "description": "The tool highlights urgent words in patient messages and suggests a priority. A nurse makes every final decision.\n\nThree clinics are testing it. Early results show urgent messages answered 45 minutes sooner.",
+    "tags": [
+      "triage",
+      "clinics",
+      "messaging"
+    ]
+  },
+  {
+    "id": "pellworth-ledger",
+    "title": "Ledger Reconciliation Engine",
+    "type": "software",
+    "organization": "Pellworth Systems",
+    "category": "Finance",
+    "status": "active",
+    "budget": 3100000,
+    "startDate": "2025-07-14",
+    "endDate": "2027-03-19",
+    "location": "Osterby, Calder",
+    "summary": "Matches bank payments to invoices and flags the ones that do not fit.",
+    "description": "Finance teams often match payments by hand at the end of each month. The engine does this daily and explains every match it makes.\n\nIt handles 200,000 payments an hour in testing.",
+    "tags": [
+      "accounting",
+      "payments",
+      "automation"
+    ]
+  },
+  {
+    "id": "tarnhollow-route-planner",
+    "title": "Delivery Route Planner",
+    "type": "software",
+    "organization": "Tarnhollow Logistics Software",
+    "category": "Transport",
+    "status": "completed",
+    "budget": 890000,
+    "startDate": "2024-05-20",
+    "endDate": "2025-08-15",
+    "location": "Marlow Bay, Calder",
+    "summary": "Plans van routes that avoid low bridges, school streets and rush hour.",
+    "description": "Drivers get a route that fits the size of their vehicle and their delivery times. Dispatchers can move stops between vans during the day.\n\nThe first customers drove 14 percent fewer miles.",
+    "tags": [
+      "logistics",
+      "maps",
+      "routing"
+    ]
+  },
+  {
+    "id": "brindlecote-classroom",
+    "title": "Offline Classroom App",
+    "type": "software",
+    "organization": "Brindlecote Learning",
+    "category": "Education",
+    "status": "active",
+    "budget": 1150000,
+    "startDate": "2026-01-26",
+    "endDate": "2027-06-25",
+    "location": "Remote",
+    "summary": "Lets students download lessons and sync their work when they reconnect.",
+    "description": "Many students have no reliable internet at home. Lessons, quizzes and notes are saved on the device and sync later without losing work.\n\nThe app is in use in 23 schools.",
+    "tags": [
+      "offline",
+      "schools",
+      "mobile"
+    ]
+  },
+  {
+    "id": "fenwright-secrets-scanner",
+    "title": "Secrets Scanner",
+    "type": "software",
+    "organization": "Fenwright Security",
+    "category": "Security",
+    "status": "completed",
+    "budget": 620000,
+    "startDate": "2024-10-07",
+    "endDate": "2025-10-31",
+    "location": "Remote",
+    "summary": "Finds passwords and keys in source code before they are published.",
+    "description": "The scanner checks every change and blocks it if it contains a password, key or token. It explains how to remove the secret safely.\n\nThe tool is free for open source projects.",
+    "tags": [
+      "secrets",
+      "code scanning",
+      "open source"
+    ]
+  },
+  {
+    "id": "umberlyn-sensor-lake",
+    "title": "Sensor Data Lake",
+    "type": "software",
+    "organization": "Umberlyn Data",
+    "category": "Data",
+    "status": "active",
+    "budget": 4700000,
+    "startDate": "2025-04-21",
+    "endDate": "2027-02-26",
+    "location": "Tessaly, Ardenne",
+    "summary": "Stores readings from millions of sensors and answers questions in seconds.",
+    "description": "Utilities and factories collect more sensor data than their databases can handle. This service compresses it to about a tenth of the size.\n\nTwo water companies are using it to look for leaks.",
+    "tags": [
+      "sensors",
+      "analytics",
+      "storage"
+    ]
+  },
+  {
+    "id": "mossgate-air-quality",
+    "title": "Air Quality Map",
+    "type": "software",
+    "organization": "Mossgate Collective",
+    "category": "Environment",
+    "status": "completed",
+    "budget": 310000,
+    "startDate": "2025-02-03",
+    "endDate": "2026-01-30",
+    "location": "Remote",
+    "summary": "Combines public and home sensors into one street-level air quality map.",
+    "description": "The map mixes official readings with those from 5,200 home sensors and removes faulty data. Anyone can download the results.\n\nA group of volunteers now maintains it.",
+    "tags": [
+      "air quality",
+      "maps",
+      "open data"
+    ]
+  },
+  {
+    "id": "cobblewick-test-runner",
+    "title": "Parallel Test Runner",
+    "type": "software",
+    "organization": "Cobblewick Tools",
+    "category": "Developer Tools",
+    "status": "on-hold",
+    "budget": 540000,
+    "startDate": "2025-08-11",
+    "endDate": "2027-04-30",
+    "location": "Remote",
+    "summary": "Splits slow test suites across machines and reruns only what changed.",
+    "description": "The runner learns how long each test takes and spreads the work evenly. In trials, a 40-minute suite finished in six minutes.\n\nWork is paused while the team finds a new lead maintainer.",
+    "tags": [
+      "testing",
+      "automation",
+      "performance"
+    ]
+  },
+  {
+    "id": "ravenshaw-incident-room",
+    "title": "Incident Room",
+    "type": "software",
+    "organization": "Ravenshaw Software",
+    "category": "Public Safety",
+    "status": "on-hold",
+    "budget": 1750000,
+    "startDate": "2026-02-09",
+    "endDate": "2027-07-30",
+    "location": "Dunmere, Calder",
+    "summary": "A shared timeline that keeps emergency teams in step during a crisis.",
+    "description": "Teams from different agencies can post updates, assign tasks and share maps in one place. Everything is recorded for the review afterwards.\n\nThe project is waiting for a second agency to join the trial.",
+    "tags": [
+      "emergency",
+      "collaboration",
+      "maps"
+    ]
+  },
+  {
+    "id": "elderquay-permit-builder",
+    "title": "Permit Form Builder",
+    "type": "software",
+    "organization": "Elderquay Digital",
+    "category": "Infrastructure",
+    "status": "planned",
+    "budget": 980000,
+    "startDate": "2027-01-18",
+    "endDate": "2027-12-17",
+    "location": "Larkhaven, Ardenne",
+    "summary": "Lets city staff build online permit forms without writing code.",
+    "description": "Staff choose the questions, documents and fees for each permit. Applicants can save a form, return to it later and track its progress.\n\nTwo cities have agreed to test the first version.",
+    "tags": [
+      "permits",
+      "forms",
+      "local government"
+    ]
+  },
+  {
+    "id": "windleholt-grid-forecast",
+    "title": "Grid Demand Forecast",
+    "type": "software",
+    "organization": "Windleholt Energy Software",
+    "category": "Data",
+    "status": "planned",
+    "budget": 2200000,
+    "startDate": "2027-03-15",
+    "endDate": "2028-08-31",
+    "location": "Osterby, Calder",
+    "summary": "Predicts electricity demand for each neighborhood 48 hours ahead.",
+    "description": "The forecast combines weather, past use and local events. Grid operators can use it to plan for peaks and avoid starting costly backup plants.\n\nHistorical data from one utility is ready for the first model.",
+    "tags": [
+      "energy",
+      "forecasting",
+      "analytics"
+    ]
+  },
+  {
+    "id": "saltmarrow-wallet",
+    "title": "Student Budget Wallet",
+    "type": "software",
+    "organization": "Saltmarrow Finance",
+    "category": "Finance",
+    "status": "cancelled",
+    "budget": 460000,
+    "startDate": "2025-06-02",
+    "endDate": "2026-05-29",
+    "location": "Remote",
+    "summary": "Would have helped students split rent and track their spending.",
+    "description": "The app was tested with 300 students. Most of them already used features built into their banking apps.\n\nThe team stopped the project and published what it learned.",
+    "tags": [
+      "budgeting",
+      "students",
+      "mobile"
+    ]
+  },
+  {
+    "id": "thistlecombe-code-search",
+    "title": "Plain Language Code Search",
+    "type": "software",
+    "organization": "Thistlecombe Labs",
+    "category": "Developer Tools",
+    "status": "active",
+    "budget": 1950000,
+    "startDate": "2026-05-11",
+    "endDate": "2027-08-27",
+    "location": "Remote",
+    "summary": "Finds code by describing what it does instead of guessing its name.",
+    "description": "Developers can ask for \"the code that sends invoices\" and see the most likely files. Everything runs on the company's own servers.\n\nThe current focus is support for larger codebases.",
+    "tags": [
+      "search",
+      "code",
+      "productivity"
+    ]
+  }
+]

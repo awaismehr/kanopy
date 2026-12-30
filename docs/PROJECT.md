@@ -25,8 +25,8 @@ Installed versions as of 2026-12-30. Parts marked – are added by later tasks.
 | Auth | Better Auth, email and password | 1.7.32 | 1.7.32 |
 | Database (auth only) | Neon Postgres, `@neondatabase/serverless` | 1.2.2 | 1.2.2 |
 | ORM | Drizzle (`drizzle-orm` / `drizzle-kit`) | 0.45.4 / 0.31.11 | 0.45.4 / 0.31.11 |
-| Project data | JSON in the repo | – | – |
-| Data validation | Zod | – | – |
+| Project data | JSON in `data/projects.json` | – | – |
+| Data validation | Zod | 4.6.7 | 4.6.7 |
 | Tests | Vitest | 5.1.2 | 5.1.2 |
 | Hosting | Vercel | – | – |
 

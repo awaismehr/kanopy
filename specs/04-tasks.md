@@ -8,7 +8,7 @@ Do these in order, one commit each. Before each commit, `bun run typecheck`, `bu
 | 2 | **Allowlist.** Pure parsing and matching functions. | AUTH-1 | ✅ |
 | 3 | **Auth config and database.** Better Auth factory with sign-up disabled, admin plugin and login hook. Drizzle schema and first migration, including the rate limit table. | AUTH-2, AUTH-5 | ✅ |
 | 4 | **Auth route handler.** Allow only sign-in and sign-out. Set up rate limiting and the client IP header. | AUTH-2, AUTH-3, AUTH-14 | ✅ |
-| 5 | **Access helper.** `evaluateAccess` and `requireAccess`. | AUTH-6, AUTH-8 | |
+| 5 | **Access helper.** `evaluateAccess` and `requireAccess`. | AUTH-6, AUTH-8 | ✅ |
 | 6 | **Seed script.** Create and `--reset`. | AUTH-9, AUTH-10 | |
 | 7 | **Login, access denied and sign-out.** Safe `next` path, and a protected `/projects` placeholder to land on. | AUTH-4, AUTH-5, AUTH-8, AUTH-12 | |
 | 8 | **Proxy.** `proxy.ts` redirects only. | AUTH-13 | |

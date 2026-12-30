@@ -6,6 +6,6 @@ export function describeError(error: unknown): string {
   if (!(error instanceof Error)) return "Unknown error";
   const message = error.message.split("\nparams:")[0];
   return error.cause instanceof Error
-    ? `${message} (${error.cause.message})`
+    ? `${message} (${describeError(error.cause)})`
     : message;
 }

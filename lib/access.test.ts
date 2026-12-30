@@ -1,3 +1,5 @@
+import { inspect } from "node:util";
+import { DrizzleQueryError } from "drizzle-orm";
 import { NextRequest } from "next/server";
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 import { authRequest, createTestAuth, PASSWORD } from "@/test/auth";
@@ -98,5 +100,18 @@ describe("requireAccess", () => {
       api: { getSession: () => Promise.reject(new Error("database down")) },
     });
     await expect(requireAccess()).rejects.toThrow("database down");
+  });
+
+  test("a failed lookup throws an error that hides the session token", async () => {
+    const cause = new DrizzleQueryError("select", ["secret-token"]);
+    getAuth.mockReturnValue({
+      api: {
+        getSession: () => Promise.reject(new Error("failed", { cause })),
+      },
+    });
+    const error: unknown = await requireAccess().catch((thrown) => thrown);
+    expect(error).toBeInstanceOf(Error);
+    // Next.js logs thrown errors in full, including their cause.
+    expect(inspect(error, { depth: 10 })).not.toContain("secret-token");
   });
 });

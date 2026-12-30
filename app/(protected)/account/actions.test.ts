@@ -1,3 +1,5 @@
+import { inspect } from "node:util";
+import { DrizzleQueryError } from "drizzle-orm";
 import { NextRequest } from "next/server";
 import { afterEach, beforeEach, expect, test, vi } from "vitest";
 import { authRequest, createTestAuth, PASSWORD } from "@/test/auth";
@@ -103,4 +105,17 @@ test("AUTH-8 refuses a removed user, and the password stays the same", async () 
 
   vi.stubEnv("ALLOWED_EMAILS", EMAIL);
   expect((await signIn(PASSWORD)).status).toBe(200);
+});
+
+test("a database failure throws an error that hides the password hash", async () => {
+  const { cookie } = await signIn(PASSWORD);
+  vi.spyOn(testAuth.auth.api, "changePassword").mockRejectedValue(
+    new DrizzleQueryError("update", ["secret-hash"], new Error("no network")),
+  );
+  const error: unknown = await submit(cookie, PASSWORD, NEW_PASSWORD).catch(
+    (thrown) => thrown,
+  );
+  expect(error).toBeInstanceOf(Error);
+  expect(inspect(error, { depth: 10 })).toContain("no network");
+  expect(inspect(error, { depth: 10 })).not.toContain("secret-hash");
 });

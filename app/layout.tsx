@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
-  title: "Kanopy Projects",
+  title: { default: "Kanopy Projects", template: "%s | Kanopy Projects" },
   description: "Search government and software projects",
 };
 

@@ -15,7 +15,7 @@ Do these in order, one commit each. Before each commit, `bun run typecheck`, `bu
 | 9 | **Change password.** `/account` page and Server Action. | AUTH-7, AUTH-8, AUTH-11 | ✅ |
 | 10 | **Project schema and sample data.** | PROJ-1, PROJ-2 | ✅ |
 | 11 | **Query functions.** URL parsing, search, filters and sorting. | PROJ-3, PROJ-4, PROJ-5, PROJ-6 | ✅ |
-| 12 | **Project data access.** `lib/projects.ts`, guarded by the helper. | AUTH-7, PROJ-10 | |
+| 12 | **Project data access.** `lib/projects.ts`, guarded by the helper. | AUTH-7, PROJ-10 | ✅ |
 | 13 | **List page.** Search form, results, and loading, empty, no results and error states. | AUTH-7, PROJ-7, PROJ-8, PROJ-11 | |
 | 14 | **Detail page.** All fields, back link, and loading, not found and error states. | AUTH-7, PROJ-9, PROJ-10, PROJ-11 | |
 | 15 | **Responsive and keyboard pass.** Fix what the checks find on every page. | PROJ-12, PROJ-13 | |

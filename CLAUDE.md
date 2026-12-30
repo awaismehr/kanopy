@@ -1,18 +1,16 @@
+@AGENTS.md
+
 # Kanopy Project Search
 
 Internal Next.js app for searching government and software projects. Read `docs/PROJECT.md` for the brief, stack, env var names and scope.
 
-`AGENTS.md` does not exist yet. If scaffolding creates it, add `@AGENTS.md` as the first line of this file.
-
 ## Commands
 
-None of these exist yet (no `package.json`). Remove each mark once the script works.
-
-- `npm run dev`: dev server (not yet)
-- `npm run build`: production build (not yet)
-- `npm run lint`: ESLint (not yet)
-- `npm run typecheck`: `tsc --noEmit` (not yet)
-- `npm test`: `vitest run` (not yet)
+- `bun run dev`: dev server
+- `bun run build`: production build
+- `bun run lint`: ESLint
+- `bun run typecheck`: generate route types, then `tsc --noEmit`
+- `bun run test`: Vitest. Do not use `bun test`, which starts Bun's own runner.
 
 ## Workflow
 

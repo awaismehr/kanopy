@@ -3,6 +3,7 @@ import { APIError, createAuthMiddleware } from "better-auth/api";
 import { nextCookies } from "better-auth/next-js";
 import { admin } from "better-auth/plugins";
 import { isAllowedEmail, parseAllowedEmails } from "./allowlist";
+import { describeError } from "./safe-error";
 
 export const MIN_PASSWORD_LENGTH = 8;
 export const MAX_PASSWORD_LENGTH = 128;
@@ -51,6 +52,14 @@ export function createAuth(database: BetterAuthOptions["database"]) {
       ipAddress: { ipAddressHeaders: ["x-vercel-forwarded-for"] },
     },
     hooks: { before: checkSignIn },
+    logger: {
+      log: (level, message, ...details: unknown[]) => {
+        const errors = details.filter((detail) => detail instanceof Error);
+        console[level](
+          ["[Better Auth]", message, ...errors.map(describeError)].join(" "),
+        );
+      },
+    },
     plugins: [
       // Only the seed script uses this, to create accounts while sign-up is off.
       admin(),

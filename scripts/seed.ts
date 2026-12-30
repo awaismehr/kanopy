@@ -6,6 +6,7 @@ import { createAuth } from "@/lib/create-auth";
 import { resetPassword } from "@/lib/db/reset-password";
 import * as schema from "@/lib/db/schema";
 import { requireEnv } from "@/lib/env";
+import { describeError } from "@/lib/safe-error";
 import { resetAccount, seedAccounts, validateSettings } from "@/lib/seed";
 
 async function main() {
@@ -45,6 +46,6 @@ async function main() {
 }
 
 main().catch((error: unknown) => {
-  console.error(error instanceof Error ? error.message : "Seeding failed");
+  console.error(describeError(error));
   process.exitCode = 1;
 });

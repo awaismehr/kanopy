@@ -1,5 +1,6 @@
 import { betterAuth, type BetterAuthOptions } from "better-auth";
 import { APIError, createAuthMiddleware } from "better-auth/api";
+import { nextCookies } from "better-auth/next-js";
 import { admin } from "better-auth/plugins";
 import { isAllowedEmail, parseAllowedEmails } from "./allowlist";
 
@@ -49,7 +50,11 @@ export function createAuth(database: BetterAuthOptions["database"]) {
       ipAddress: { ipAddressHeaders: ["x-vercel-forwarded-for"] },
     },
     hooks: { before: checkSignIn },
-    // Only the seed script uses this, to create accounts while sign-up is off.
-    plugins: [admin()],
+    plugins: [
+      // Only the seed script uses this, to create accounts while sign-up is off.
+      admin(),
+      // Sets cookies from Server Actions. Must be last.
+      nextCookies(),
+    ],
   });
 }

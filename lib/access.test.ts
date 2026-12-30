@@ -1,13 +1,15 @@
-import { beforeEach, describe, expect, test, vi, afterEach } from "vitest";
+import { NextRequest } from "next/server";
+import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 import { authRequest, createTestAuth, PASSWORD } from "@/test/auth";
 import { evaluateAccess, requireAccess } from "./access";
 
-const { getAuth, headers } = vi.hoisted(() => ({
+const { getAuth, headers, cookies } = vi.hoisted(() => ({
   getAuth: vi.fn(),
   headers: vi.fn(),
+  cookies: vi.fn(),
 }));
 vi.mock("@/lib/auth", () => ({ getAuth }));
-vi.mock("next/headers", () => ({ headers }));
+vi.mock("next/headers", () => ({ headers, cookies }));
 vi.mock("next/navigation", () => ({
   redirect: (path: string) => {
     throw new Error(`redirect:${path}`);
@@ -34,9 +36,17 @@ describe("AUTH-6 evaluateAccess", () => {
 });
 
 describe("requireAccess", () => {
+  function sendCookie(cookie: string) {
+    const request = new NextRequest("http://localhost", {
+      headers: { cookie },
+    });
+    cookies.mockResolvedValue(request.cookies);
+  }
+
   beforeEach(() => {
     vi.stubEnv("ALLOWED_EMAILS", "listed@example.com");
     headers.mockResolvedValue(new Headers());
+    sendCookie("");
   });
   afterEach(() => {
     vi.unstubAllEnvs();
@@ -52,8 +62,7 @@ describe("requireAccess", () => {
         password: PASSWORD,
       }),
     );
-    const cookie = response.headers.get("set-cookie")!.split(";")[0];
-    headers.mockResolvedValue(new Headers({ cookie }));
+    sendCookie(response.headers.get("set-cookie")!.split(";")[0]);
   }
 
   test("AUTH-6 returns the signed-in, listed user", async () => {
@@ -61,6 +70,15 @@ describe("requireAccess", () => {
     expect(await requireAccess()).toMatchObject({
       email: "listed@example.com",
     });
+  });
+
+  test("AUTH-11 uses the cookie a Server Action has just replaced", async () => {
+    await signIn();
+    // Next.js keeps the old value in headers() while it re-renders the page.
+    headers.mockResolvedValue(
+      new Headers({ cookie: "better-auth.session_token=revoked" }),
+    );
+    await expect(requireAccess()).resolves.toBeDefined();
   });
 
   test("AUTH-6 sends a visitor with no session to /login", async () => {

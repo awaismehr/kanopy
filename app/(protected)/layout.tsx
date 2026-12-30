@@ -10,7 +10,12 @@ export default function ProtectedLayout({ children }: LayoutProps<"/">) {
           <Link href="/projects" className="font-medium">
             Kanopy Projects
           </Link>
-          <SignOutButton />
+          <nav className="flex items-center gap-4">
+            <Link href="/account" className="text-sm hover:underline">
+              Account
+            </Link>
+            <SignOutButton />
+          </nav>
         </div>
       </header>
       <main className="mx-auto w-full max-w-5xl p-4">{children}</main>

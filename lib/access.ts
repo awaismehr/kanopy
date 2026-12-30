@@ -1,5 +1,5 @@
 import "server-only";
-import { headers } from "next/headers";
+import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { cache } from "react";
 import { isAllowedEmail, parseAllowedEmails } from "./allowlist";
@@ -22,7 +22,12 @@ export function evaluateAccess(
  * per request, so calling it more than once costs one session lookup.
  */
 export const requireAccess = cache(async () => {
-  const session = await getAuth().api.getSession({ headers: await headers() });
+  // cookies(), not headers(): after a Server Action replaces the session, only
+  // cookies() has the new one while the page re-renders.
+  const cookie = (await cookies()).toString();
+  const session = await getAuth().api.getSession({
+    headers: new Headers({ cookie }),
+  });
   const access = evaluateAccess(
     session,
     parseAllowedEmails(process.env.ALLOWED_EMAILS),
